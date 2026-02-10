@@ -1,0 +1,2 @@
+# aireseptoriy
+ai orqali loyiham 
